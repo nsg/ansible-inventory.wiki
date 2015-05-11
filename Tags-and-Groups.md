@@ -43,3 +43,7 @@ The example above resolved to this layout:
      myhost1     myhost3      myhost3      myhost3    myhost1
      myhost2
 ```
+
+Yes, the host are defines several times, this is a hack but it works. You just need to remember a few things.
+
+* Never define _the same_ variable to a "normal group" and "a tag group" at the same time, the behavior for this is undefined and the code may eat your kittens and servers. Well, not really, the groups are parsed alphabetical... but really this is confusing keep them separated is the only sane way.
