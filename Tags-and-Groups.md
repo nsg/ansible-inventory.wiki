@@ -32,7 +32,7 @@ groups:
 
 ## Automatic tag groups
 
-The example above actually creates four more groups, the group `www`, `db`, `example` and `com`. Basically the host and domain name is split on `[^[0-9a-z]]` and the hosts are _also_ put in these groups. It is important to remember that tag groups are not children under any other group.
+The example above actually creates four more groups, the group `www`, `db`, `example` and `com`. Basically the host and domain name is split on `[^0-9a-z]` and the hosts are _also_ put in these groups. It is important to remember that tag groups are not children under any other group.
 
 The example above resolved to this layout:
 ```
