@@ -15,3 +15,5 @@ webservers.yml
 - www2.example.com
 - www3.example.com
 ```
+
+You can also use includes in clever ways to include common variables.
