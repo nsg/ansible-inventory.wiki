@@ -9,7 +9,7 @@ groups:
   - myhost01.example.com
 ```
 
-Run the script and inspect the output:
+Run Ansible:
 ```
 $ ansible -i inventory.py --list-hosts -m setup all
     myhost01.example.com
