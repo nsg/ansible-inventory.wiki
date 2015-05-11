@@ -1,3 +1,18 @@
-# Tags and Groups
-
 It is important that you understand the difference between tag groups and normal groups and how they are assigned.
+
+# Normal groups
+
+These are simple in the sense that they works exactly like normal Ansible groups like `[group]` and so on. Let me explain with a example.
+
+```ini
+[mygroup:children]
+subgroup1
+subgroup2
+
+[subgroup1]
+myhost1.example.com
+myhost2.example.com
+
+[subgroup2]
+myhost3.example.com
+```
