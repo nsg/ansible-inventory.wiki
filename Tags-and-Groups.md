@@ -6,15 +6,15 @@ These are simple in the sense that they works exactly like normal Ansible groups
 
 ```ini
 [mygroup:children]
-subgroup1
-subgroup2
+webserver
+database
 
-[subgroup1]
-myhost1.example.com
-myhost2.example.com
+[webserver]
+www1.example.com
+www2.example.com
 
-[subgroup2]
-myhost3.example.com
+[database]
+db1.example.com
 ```
 
 To define the same thing in YAML use something like this:
@@ -23,25 +23,25 @@ To define the same thing in YAML use something like this:
 
 groups:
   mygroup:
-    subgroup1:
-      - myhost1.example.com
-      - myhost2.example.com
-    subgroup1:
-      - myhost3.example.com
+    webserver:
+      - www1.example.com
+      - www2.example.com
+    database:
+      - db1.example.com
 ```
 
 ## Automatic tag groups
 
-The example above actually creates tree more groups, the group `myhost`, `example` and `com`. Basically the host and domain name is split on `[^[0-9a-z]]` and the hosts are _also_ put in these groups. It is important to remember that tag groups are not children under any other group.
+The example above actually creates four more groups, the group `www`, `db`, `example` and `com`. Basically the host and domain name is split on `[^[0-9a-z]]` and the hosts are _also_ put in these groups. It is important to remember that tag groups are not children under any other group.
 
 The example above resolved to this layout:
 ```
-           mygroup            myhost       example     com
-          /      \              |            |          |
-    subgroup1   subgroup2     myhost1      myhost1    myhost1
-        |          |          myhost2      myhost2    myhost1
-     myhost1     myhost3      myhost3      myhost3    myhost1
-     myhost2
+           mygroup            www     db    example     com
+          /      \             |       |       |         |
+    webserver     db          www1    db1     www1      www1
+        |          |          www2            www2      www2
+     www1         db1                         db1       db1
+     www2
 ```
 
 Yes, the host are defines several times, this is a hack but it works. You just need to remember a few things.
