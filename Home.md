@@ -11,30 +11,8 @@ groups:
 
 Run the script and inspect the output:
 ```
-$ ./inventory.py --list
-{
-  "com": {
-    "hosts": [
-      "myhost01.example.com"
-    ]
-  }, 
-  "myhost": {
-    "hosts": [
-      "myhost01.example.com"
-    ]
-  }, 
-  "root": {
-    "hosts": [
-      "myhost01.example.com"
-    ]
-  }, 
-  "_meta": {
-    "hostvars": {}
-  }, 
-  "example": {
-    "hosts": [
-      "myhost01.example.com"
-    ]
-  }
-}
+$ ansible -i inventory.py --list-hosts -m setup all
+    myhost01.example.com
 ```
+
+For more information see the sub pages.
