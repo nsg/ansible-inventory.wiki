@@ -7,4 +7,4 @@ groups:
       - mytag
 ```
 
-See [Variables to hosts] and [Tags and Groups] for more info about tag groups and the `name` syntax.
+See [[Variables to hosts]] and [[Tags and Groups]] for more info about tag groups and the `name` syntax.
