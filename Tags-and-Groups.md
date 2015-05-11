@@ -16,3 +16,15 @@ myhost2.example.com
 [subgroup2]
 myhost3.example.com
 ```
+
+To define the same thing in YAML use something like this:
+```yml
+---
+
+groups:
+  subgroup1:
+    - myhost1.example.com
+    - myhost2.example.com
+  subgroup1:
+    - myhost3.example.com
+```
