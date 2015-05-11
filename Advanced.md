@@ -35,7 +35,7 @@ site=stage
 
 Like you can see, the host is defined twice and it is undefined what will happen. In current version of the ini parser `site` will be `stage` because it is defined last. But we can't trust that these things stay the same so please avoid!
 
-If you like to use the tag vars use that think and use that properly, something like this:
+If you like to use the tag groups use that think and use that properly, something like this:
 
 ```yml
 
