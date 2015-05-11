@@ -50,3 +50,5 @@ tagvars:
   prod:
     site: "lon"
 ```
+
+... or even better, use `group_vars`.
