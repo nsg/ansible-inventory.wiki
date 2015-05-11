@@ -15,4 +15,4 @@ $ ansible -i inventory.py --list-hosts -m setup all
     myhost01.example.com
 ```
 
-For more information see the sub pages.
+For more information see the [sub pages](Tags and Groups).
