@@ -48,6 +48,4 @@ Yes, the host are defines several times, this is a hack but it works. You just n
 
 * Never define _the same_ variable to a "normal group" and "a tag group" at the same time, the behavior for this is undefined and the code may eat your kittens and servers. Well, not really, the groups are parsed alphabetical... but really this is confusing keep them separated is the only sane way.
 
-## Make your own tag groups
-
-Automatic tagging is awesome, you can define your own rules. The code walks over each piece of the hostname and domain, in our example that is `myhost`, `example` and `com`.
+You can also create your own rules, for that see matcher groups.
