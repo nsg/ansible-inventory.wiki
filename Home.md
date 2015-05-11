@@ -1,1 +1,1 @@
-TODO
+All you need is `inventory.py` from this repository. I recommend that you check it in with your inventory files to keep things simple. The script will try to open a file called inventory.yml from your current directory by default.
