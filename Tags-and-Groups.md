@@ -1,6 +1,6 @@
 It is important that you understand the difference between tag groups and normal groups and how they are assigned.
 
-# Normal groups
+## Normal groups
 
 These are simple in the sense that they works exactly like normal Ansible groups like `[group]` and so on. Let me explain with a example.
 
@@ -28,3 +28,7 @@ groups:
   subgroup1:
     - myhost3.example.com
 ```
+
+## Automatic tag groups
+
+The example above actually creates tree more groups, the group `myhost`, `example` and `com`. Basically the host and domain name is split on `[^[0-9a-z]]`.
