@@ -2,7 +2,7 @@ I told you under [[Tags and Groups]] that you need to be careful with tag groups
 
 ```yml
 
-groups:
+root:
   hosts:
     - www1.prod.example.com
     - www1.stage.example.com
