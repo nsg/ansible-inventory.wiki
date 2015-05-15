@@ -21,13 +21,12 @@ To define the same thing in YAML use something like this:
 ```yml
 ---
 
-groups:
-  mygroup:
-    webserver:
-      - www1.example.com
-      - www2.example.com
-    database:
-      - db1.example.com
+mygroup:
+  webserver:
+    - www1.example.com
+    - www2.example.com
+  database:
+    - db1.example.com
 ```
 
 ## Automatic tag groups
