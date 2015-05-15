@@ -1,7 +1,7 @@
 Normal group variables are defined inline like this:
 
 ```yml
-groups:
+root:
   site:
     docker:
       hosts:
@@ -17,12 +17,12 @@ The variable `foo` is set to `1` to the group `site`, and `2` to `docker`. The v
 Also note the use of `hosts` in this example. You can't mix lists and dicts in YAML so this is a workaround for that. These to examples are identical:
 
 ```yaml
-groups:
+root:
   - myhost
 ```
 
 ```yaml
-groups:
+root:
   hosts:
     - myhost
 ```
