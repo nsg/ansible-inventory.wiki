@@ -1,7 +1,7 @@
 You can tag a specific host like this:
 
 ```yml
-groups:
+root:
   - name: myhost
     tags:
       - mytag
