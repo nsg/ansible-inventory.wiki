@@ -39,7 +39,7 @@ If you like to use the tag groups use that think and use that properly, somethin
 
 ```yml
 
-groups:
+root:
   hosts:
     - www1.prod.example.com
     - www1.stage.example.com
