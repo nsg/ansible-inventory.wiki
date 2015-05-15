@@ -1,7 +1,7 @@
 Let assume that we have this inventory:
 
 ```yml
-groups:
+root:
   - myhost.example.com
 ```
 
