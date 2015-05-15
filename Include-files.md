@@ -3,7 +3,7 @@ One large file will be messy quite quickly, I recommend that you split your inve
 inventory.yml
 ```yml
 
-groups:
+root:
   webservers:
     include:
       - webservers.yml
