@@ -65,6 +65,7 @@ In theory I could define the variables under `group_vars/stage.yml` (and prod) a
 innodb_buffer_pool_size: 4096M
 query_cache_size: 32M
 ```
+These variables will be assigned to all hosts tagged with `db`.
 
 ## site.yml
 ```yml
@@ -78,3 +79,5 @@ query_cache_size: 32M
     - debug: msg="Stage stuff"
 
 ```
+
+I like to use unions like `stage:&db`. An alternative way to refer to the stage galera machines would be with the group `company-galera-stage`, or `stage:&company-galera`.
